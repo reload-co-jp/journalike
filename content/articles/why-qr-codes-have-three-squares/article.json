@@ -1,0 +1,48 @@
+{
+  "id": "why-qr-codes-have-three-squares",
+  "slug": "why-qr-codes-have-three-squares",
+  "title": "QRコードの隅に、四角い印があるのはなぜか？",
+  "description": "1994年に発表されたQRコード。素早く読み取るために生まれた四角い印と、世界に広がった理由をたどる。",
+  "question": "QRコードの四角い印は、なぜあの形に決まった？",
+  "type": "explainer",
+  "category": ["technology", "history", "society"],
+  "tags": ["QRコード", "発明", "日本"],
+  "thumbnail": "/images/qr-code/thumbnail.webp",
+  "heroImage": "/images/qr-code/hero.webp",
+  "heroAlt": "二次元コードを思わせる四角い印と点のグラフィック",
+  "theme": {
+    "accent": "#0b6e54"
+  },
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "status": "published",
+  "readingTime": 3,
+  "sample": true,
+  "review": {
+    "aiAssisted": true,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "relatedArticles": ["www-world-wide-wagyu"],
+  "sources": [
+    {
+      "id": "denso-qr-history",
+      "title": "QRコード道のり",
+      "publisher": "株式会社デンソーウェーブ",
+      "url": "https://www.qrcode.com/history/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "primary",
+      "claims": [
+        {
+          "text": "切り出しシンボルの形は、帳票などで出現率が最も低い図形として選ばれた",
+          "section": "四角い印は「ここにある」の合図"
+        },
+        {
+          "text": "特許を保有しながら、規格化されたQRコードには権利を行使しないと明言した",
+          "section": "誰でも使えることが、普及を後押しした"
+        }
+      ]
+    }
+  ]
+}

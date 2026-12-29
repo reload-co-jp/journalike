@@ -1,94 +1,72 @@
-# Next.js Static Site Template
+# journalike
 
-Next.js 16 + React 19 + TypeScript を使用した静的サイト生成のテンプレートリポジトリです。GitHub Pages へのデプロイが自動化されています。
+気になることを、ちゃんと調べる。日常の疑問や社会課題を調査し、図表とストーリーで伝えるビジュアル型教養メディアです。
 
-## 技術スタック
+- 公開 URL：https://journalike.reload.co.jp
+- 構成：Next.js（App Router・静的書き出し）/ TypeScript / vanilla-extract / JSON + MDX / Zod
 
-- **Next.js** 16 - App Router / Static Export
-- **React** 19
-- **TypeScript** 5
-- **ESLint** 9 - Flat Config
-- **Prettier** 3
+## 開発
 
-## このテンプレートの使い方
-
-1. **「Use this template」ボタン**をクリックして新しいリポジトリを作成
-2. リポジトリをクローン
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   cd YOUR_REPO
-   ```
-3. 依存関係をインストール
-   ```bash
-   pnpm install
-   ```
-4. 開発サーバーを起動
-   ```bash
-   pnpm dev
-   ```
-
-## セットアップ後にやること
-
-### 1. `next.config.js` の修正
-
-`basePath` をリポジトリ名に変更してください：
-
-```js
-basePath: process.env.NODE_ENV === "production" ? "/YOUR_REPO_NAME" : "",
+```bash
+pnpm install
+pnpm dev
 ```
 
-### 2. `app/layout.tsx` の修正
+| コマンド             | 説明                                               |
+| -------------------- | -------------------------------------------------- |
+| `pnpm dev`           | 開発サーバーを起動（下書きも表示）                 |
+| `pnpm build`         | コンテンツを検証し、静的サイトを `out/` に書き出す |
+| `pnpm content:check` | `content/` の不備を検出                            |
+| `pnpm test`          | テストを実行                                       |
+| `pnpm lint`          | ESLint を実行                                      |
+| `pnpm typecheck`     | 型を検査                                           |
+| `pnpm format`        | Prettier で整形                                    |
+| `pnpm images`        | 同梱記事のグラフィックを再生成                     |
 
-メタデータとサイト情報を更新してください：
+## 記事を追加する
 
-```tsx
-export const metadata: Metadata = {
-  title: "Your Site Title",
-  description: "Your site description",
-}
-```
+アプリケーションコードの変更は不要です。
 
-### 3. GitHub Pages の設定
+1. `content/articles/<slug>/` に `article.json` と `article.mdx` を作る。
+2. 画像を WebP または AVIF で `public/images/` に置く。
+3. `pnpm content:check` で検証し、`pnpm dev` で表示を確かめる。
+4. 人が内容と出典を確認し、`review` に確認者と確認日を記入する。
 
-1. リポジトリの **Settings** → **Pages** へ移動
-2. **Source** を「GitHub Actions」に設定
+既存の `www-world-wide-wagyu` が、すべての機能を使った見本です。項目の定義は `src/lib/schema.ts` にあります。
 
-## ディレクトリ構成
+### article.json の主な項目
 
-```
-.
-├── app/
-│   ├── layout.tsx      # ルートレイアウト
-│   ├── page.tsx        # ホームページ
-│   └── reset.css       # CSSリセット
-├── .github/
-│   └── workflows/
-│       ├── lint.yml    # リント自動実行
-│       └── deploy.yml  # GitHub Pages 自動デプロイ
-├── next.config.js      # Next.js 設定
-├── tsconfig.json       # TypeScript 設定
-├── eslint.config.mjs   # ESLint 設定
-└── .prettierrc.json    # Prettier 設定
-```
+| 項目              | 説明                                                            |
+| ----------------- | --------------------------------------------------------------- |
+| `status`          | `draft`（開発環境だけに表示）または `published`                 |
+| `type`            | `feature` / `explainer` / `data` / `column`                     |
+| `category`        | `content/categories.json` に登録した slug                       |
+| `theme.accent`    | 記事のテーマカラー。白とのコントラスト比 4.5 以上               |
+| `theme.hero`      | `plain`（標準）または `cover`（テーマカラーの面と画像を並べる） |
+| `question`        | トップページの DISCOVER に表示する疑問（任意）                  |
+| `relatedArticles` | 関連記事の ID。3件に満たない分はタグとカテゴリから自動で補う    |
+| `sources`         | 出典。`claims` に裏付ける主張と、本文の見出しを記載する         |
+| `review`          | AI の利用有無、確認者、確認日。未確認の記事には画面に注記が出る |
+| `sample`          | `true` で検索エンジン・RSS・サイトマップの対象外にする          |
 
-## スクリプト
+### MDX で使えるコンポーネント
 
-| コマンド         | 説明                                |
-| ---------------- | ----------------------------------- |
-| `pnpm dev`       | 開発サーバーを起動                  |
-| `pnpm build`     | 静的サイトをビルド（`/out` に出力） |
-| `pnpm lint`      | ESLint を実行                       |
-| `pnpm format`    | Prettier でコードをフォーマット     |
-| `pnpm typecheck` | TypeScript の型チェック             |
+| コンポーネント                                    | 役割                                                  |
+| ------------------------------------------------- | ----------------------------------------------------- |
+| `Lead` / `Summary` / `Highlight` / `Quote`        | 導入文、結論の要約、重要ポイント、引用                |
+| `Section`                                         | 背景色を変える帯。`tone` は `tint` / `accent` / `ink` |
+| `Statistic` / `StatisticGroup`                    | 数値の強調、横並びのまとまり                          |
+| `Chart`                                           | グラフ。`type` は `column` / `bar` / `line`           |
+| `Comparison` / `Timeline` / `Diagram`             | 比較表、年表、概念図                                  |
+| `ImageFigure`                                     | 画像とキャプション                                    |
+| `Source`                                          | 出典番号。`<Source id="a b" />` で複数指定できる      |
+| `NextQuestion`                                    | さらに考えるための問い                                |
+| `TableOfContents` / `Sources` / `RelatedArticles` | 目次、参考資料、関連記事。省略すると標準の位置に入る  |
 
-## 機能
+図表と `Statistic`、`Quote` には `source="出典ID"` を指定できます。見出しは `##` から始めます。指定の誤りはビルド時にエラーになります。
 
-- **静的サイト生成** - `next build` で `/out` に HTML を出力
-- **自動デプロイ** - main ブランチへの push で GitHub Pages に自動デプロイ
-- **自動リント** - push 時に ESLint / Prettier チェックを実行
-- **依存関係の自動更新** - Dependabot による週次チェック
-- **エディタ設定** - VS Code での自動フォーマット設定済み
+## 公開
 
-## ライセンス
+`main` への push で GitHub Pages にデプロイします。公開記事に人による確認が済んでいないもの（`review.reviewedBy` が `null`）があると、デプロイは止まります。
 
-ISC
+初回だけ、リポジトリの Settings → Pages で Source を「GitHub Actions」、Custom domain を `journalike.reload.co.jp` に設定してください。

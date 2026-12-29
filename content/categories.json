@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "daily",
+    "name": "日常",
+    "description": "暮らしのなかで、ふと気になる疑問を調べる。"
+  },
+  {
+    "slug": "society",
+    "name": "社会",
+    "description": "人が集まって暮らす仕組みと課題を考える。"
+  },
+  {
+    "slug": "economy",
+    "name": "経済",
+    "description": "お金とモノの流れから、世の中の動きを読み解く。"
+  },
+  {
+    "slug": "science",
+    "name": "科学",
+    "description": "身のまわりの現象を、原理から理解する。"
+  },
+  {
+    "slug": "technology",
+    "name": "技術",
+    "description": "便利さを支える発明と設計をたどる。"
+  },
+  {
+    "slug": "psychology",
+    "name": "心理",
+    "description": "人の行動と心の動きを、研究から見つめる。"
+  },
+  {
+    "slug": "history",
+    "name": "歴史",
+    "description": "いまにつながる出来事と経緯を振り返る。"
+  },
+  {
+    "slug": "culture",
+    "name": "文化",
+    "description": "食や習慣、表現の背景にあるものを探る。"
+  }
+]

@@ -18,11 +18,7 @@
   "status": "published",
   "readingTime": 3,
   "sample": true,
-  "review": {
-    "aiAssisted": true,
-    "reviewedBy": null,
-    "reviewedAt": null
-  },
+  "aiAssisted": true,
   "relatedArticles": ["www-world-wide-wagyu"],
   "sources": [
     {

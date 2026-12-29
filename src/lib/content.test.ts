@@ -30,7 +30,7 @@ const base = {
   updatedAt: "2026-01-02",
   status: "published",
   readingTime: 3,
-  review: { aiAssisted: false, reviewedBy: null, reviewedAt: null },
+  aiAssisted: false,
   relatedArticles: [],
   sources: [source],
 }

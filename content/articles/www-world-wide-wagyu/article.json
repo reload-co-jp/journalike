@@ -1,0 +1,268 @@
+{
+  "id": "www-world-wide-wagyu",
+  "slug": "www-world-wide-wagyu",
+  "title": "和牛はどのようにして世界を魅了したのか？",
+  "subtitle": "霜降りの科学、海を渡った血統、伸び続ける輸出",
+  "description": "和牛4品種の成り立ちから霜降りの科学、海外に渡った遺伝資源、WAGYUとの違い、輸出の推移と課題までを、公的統計と論文をもとに調査する。",
+  "issue": 1,
+  "kicker": "WWW – World Wide Wagyu",
+  "question": "海外の「WAGYU」は、日本の「和牛」と同じもの？",
+  "type": "feature",
+  "category": ["daily", "economy", "history", "culture"],
+  "tags": ["和牛", "食文化", "日本", "輸出", "畜産"],
+  "thumbnail": "/images/www/thumbnail.webp",
+  "heroImage": "/images/www/hero.webp",
+  "heroAlt": "赤い地に白い筋が網目状に広がる、霜降りの模様を描いたグラフィック",
+  "heroCaption": "霜降りの模様をもとに制作したグラフィック。実際の肉の写真ではありません。",
+  "theme": {
+    "accent": "#9b1b30",
+    "hero": "cover"
+  },
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "status": "published",
+  "readingTime": 10,
+  "sample": false,
+  "review": {
+    "aiAssisted": true,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "relatedArticles": [],
+  "sources": [
+    {
+      "id": "maff-aff-breeds",
+      "title": "特集1 和牛(1)（広報誌「aff」2016年8月号）",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/pr/aff/1608/spe1_01.html",
+      "publishedAt": "2016-08",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "和牛は4品種とそれらの交雑種だけを指す",
+          "section": "和牛とは何を指すのか"
+        },
+        {
+          "text": "黒毛和種は明治時代に外国種と交配して改良され、昭和19年に日本固有の肉用種に認定された",
+          "section": "働く牛から、食べる牛へ"
+        }
+      ]
+    },
+    {
+      "id": "nippon-roots",
+      "title": "The Roots of Wagyū: From Local Cattle to Global Brand",
+      "publisher": "nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/b12201/",
+      "publishedAt": "2026-04-27",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "黒毛和種が国内の和牛の98%を占める",
+          "section": "和牛とは何を指すのか"
+        },
+        {
+          "text": "黒毛和種の雌牛の99.9%が田尻号の子孫にあたる",
+          "section": "改良を導いた「ものさし」"
+        },
+        {
+          "text": "1998年末までに牛247頭と精液約1万3,000本が米国へ渡った",
+          "section": "海を渡った遺伝資源"
+        }
+      ]
+    },
+    {
+      "id": "gotoh-2018",
+      "title": "The Japanese Wagyu beef industry: current situation and future prospects - A review",
+      "publisher": "Asian-Australasian Journal of Animal Sciences",
+      "url": "https://doi.org/10.5713/ajas.18.0333",
+      "publishedAt": "2018-07-01",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "黒毛和種のロース芯の筋肉内脂肪は30%を超えるまでに増えた",
+          "section": "霜降りは、なぜとろけるのか"
+        },
+        {
+          "text": "生産費の高さ、輸入飼料への依存、排せつ物の処理が課題である",
+          "section": "これからの課題"
+        }
+      ]
+    },
+    {
+      "id": "taniguchi-2004",
+      "title": "Genotype of stearoyl-CoA desaturase is associated with fatty acid composition in Japanese Black cattle",
+      "publisher": "Mammalian Genome",
+      "url": "https://doi.org/10.1007/s00335-003-2286-8",
+      "publishedAt": "2004-02-01",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "SCD遺伝子のA型は、一価不飽和脂肪酸の割合の高さと脂肪の融点の低さに関係する",
+          "section": "霜降りは、なぜとろけるのか"
+        }
+      ]
+    },
+    {
+      "id": "maff-aff-grade",
+      "title": "特集1 和牛（牛肉の格付け）（広報誌「aff」2016年8月号）",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/pr/aff/1608/spe2_01.html",
+      "publishedAt": "2016-08",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "肉質等級は4項目の最も低い等級で決まり、脂肪交雑は12段階で評価する",
+          "section": "改良を導いた「ものさし」"
+        }
+      ]
+    },
+    {
+      "id": "awa-30years",
+      "title": "AWA 30 Years",
+      "publisher": "Australian Wagyu Association",
+      "url": "https://wagyu.org.au/wp-content/uploads/2019/11/AWA-30years.pdf",
+      "publishedAt": "2019",
+      "accessedAt": "2026-12-30",
+      "type": "primary",
+      "claims": [
+        {
+          "text": "1976年から1997年に推定221頭が日本から輸出された",
+          "section": "海を渡った遺伝資源"
+        },
+        {
+          "text": "1990年1月に最初の生体がオーストラリアの農場に着いた",
+          "section": "海を渡った遺伝資源"
+        }
+      ]
+    },
+    {
+      "id": "loc-export",
+      "title": "Holy Cow – Making Sense of Japanese Wagyu Cow Export Rules",
+      "publisher": "米国議会図書館",
+      "url": "https://blogs.loc.gov/law/2019/01/holy-cow-making-sense-of-japanese-wagyu-cow-export-rules/",
+      "publishedAt": "2019-01",
+      "accessedAt": "2026-12-30",
+      "type": "secondary",
+      "claims": [
+        {
+          "text": "1991年から1999年に240頭と精液1万5,000本が輸出された",
+          "section": "海を渡った遺伝資源"
+        }
+      ]
+    },
+    {
+      "id": "jetro-wagyu",
+      "title": "日本産食材ピックアップ 和牛",
+      "publisher": "日本貿易振興機構（JETRO）",
+      "url": "https://www.jetro.go.jp/agriportal/pickup/wagyu.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "国内で「和牛」と表示するには、国内で生まれ育ち、品種の条件を満たすことが求められる",
+          "section": "「和牛」と「WAGYU」は何が違うのか"
+        },
+        {
+          "text": "2017年に和牛統一マークを刷新した",
+          "section": "名前と血統を守る"
+        }
+      ]
+    },
+    {
+      "id": "awa-breeding",
+      "title": "Fullblood and Commercial Breeding",
+      "publisher": "Australian Wagyu Association",
+      "url": "https://www.wagyu.org.au/for-members/fullblood-and-commercial-breeding",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "primary",
+      "claims": [
+        {
+          "text": "フルブラッドは祖先がすべて日本に由来する牛、ピュアブレッドはWagyuの割合が93%以上の交雑牛を指す",
+          "section": "「和牛」と「WAGYU」は何が違うのか"
+        }
+      ]
+    },
+    {
+      "id": "maff-gi-kobe",
+      "title": "登録の公示（第3号）神戸ビーフ",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0003/index.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "神戸ビーフは2015年12月22日に地理的表示として登録された",
+          "section": "名前と血統を守る"
+        }
+      ]
+    },
+    {
+      "id": "maff-genetics",
+      "title": "家畜遺伝資源の管理・保護",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/chikusan/kikaku/kachiku_iden.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "2018年の不正輸出未遂を受け、和牛遺伝資源関連2法が2020年10月1日に施行された",
+          "section": "名前と血統を守る"
+        }
+      ]
+    },
+    {
+      "id": "maff-export-2025",
+      "title": "2025年農林水産物・食品の輸出実績（品目別）",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/shokusan/export/e_info/attach/pdf/zisseki-317.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "牛肉の輸出額は2025年に731.0億円、輸出量は1万2,627トンだった",
+          "section": "輸出はどこまで伸びたか"
+        }
+      ]
+    },
+    {
+      "id": "maff-kpi-2026",
+      "title": "食料・農業・農村基本計画の目標・KPIの検証",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/council/seisaku/kikaku/bukai/attach/pdf/260821-11.pdf",
+      "publishedAt": "2026-08",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "牛肉の2030年の輸出目標は1,132億円である",
+          "section": "輸出はどこまで伸びたか"
+        }
+      ]
+    },
+    {
+      "id": "nishio-2023",
+      "title": "Comparing pedigree and genomic inbreeding coefficients, and inbreeding depression of reproductive traits in Japanese Black cattle",
+      "publisher": "BMC Genomics",
+      "url": "https://doi.org/10.1186/s12864-023-09480-5",
+      "publishedAt": "2023-07-05",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "1985年から1997年に黒毛和種の有効集団サイズは17.2まで減り、平均近交係数は5.4%に上がった",
+          "section": "これからの課題"
+        }
+      ]
+    }
+  ]
+}

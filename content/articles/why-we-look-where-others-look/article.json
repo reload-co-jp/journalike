@@ -1,0 +1,48 @@
+{
+  "id": "why-we-look-where-others-look",
+  "slug": "why-we-look-where-others-look",
+  "title": "誰かが見上げていると、つい見てしまうのはなぜか？",
+  "description": "街なかで他人の視線を追ってしまう行動を、3,325人の歩行者を追跡した研究から読み解く。",
+  "question": "見上げる人が増えるほど、つられる人も増え続ける？",
+  "type": "data",
+  "category": ["psychology", "society"],
+  "tags": ["視線", "群衆", "行動"],
+  "thumbnail": "/images/looking-up/thumbnail.webp",
+  "heroImage": "/images/looking-up/hero.webp",
+  "heroAlt": "多くの人が同じ一点に視線を向ける様子を点と線で描いたグラフィック",
+  "theme": {
+    "accent": "#5b2a86"
+  },
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "status": "published",
+  "readingTime": 2,
+  "sample": true,
+  "review": {
+    "aiAssisted": true,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "relatedArticles": [],
+  "sources": [
+    {
+      "id": "gallup-2012",
+      "title": "Visual attention and the acquisition of information in human crowds",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1116141109",
+      "publishedAt": "2012-04-23",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "視線を追う確率は見上げる集団が大きいほど上がるが、やがて頭打ちになる",
+          "section": "人数が増えると、どうなるか"
+        },
+        {
+          "text": "視覚的な相互作用は主に2メートル以内で起きる",
+          "section": "影響が届くのは、すぐ近くまで"
+        }
+      ]
+    }
+  ]
+}

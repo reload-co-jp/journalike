@@ -1,12 +1,13 @@
-/** @type {import('next').NextConfig} */
+import { createVanillaExtractPlugin } from "@vanilla-extract/next-plugin"
 
+const withVanillaExtract = createVanillaExtractPlugin()
+
+/** @type {import('next').NextConfig} */
 const nextConfig = {
   output: "export",
-  basePath: process.env.NODE_ENV === "production" ? "/page" : "",
   trailingSlash: true,
-  images: {
-    unoptimized: true,
-  },
+  // 静的書き出しのため、画像は scripts/ で事前に WebP へ最適化する
+  images: { unoptimized: true },
 }
 
-export default nextConfig
+export default withVanillaExtract(nextConfig)

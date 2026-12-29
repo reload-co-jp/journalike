@@ -1,0 +1,6 @@
+pnpm-lock.yaml
+.next
+out
+next-env.d.ts
+# Prettier は MDX 2 以降の構文に対応しておらず、コンポーネント内のリストなどを壊す
+*.mdx

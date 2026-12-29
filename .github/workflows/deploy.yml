@@ -33,6 +33,10 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      # 人による確認が済んでいない記事を公開しない
+      - name: Check content and editorial review
+        run: pnpm content:check --require-review
+
       - name: Build application
         run: pnpm build
 

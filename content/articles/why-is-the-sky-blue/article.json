@@ -1,0 +1,48 @@
+{
+  "id": "why-is-the-sky-blue",
+  "slug": "why-is-the-sky-blue",
+  "title": "空はなぜ青く、夕焼けはなぜ赤いのか？",
+  "description": "同じ太陽の光なのに、昼と夕方で空の色が変わる理由を、光の散乱から説明する。",
+  "question": "火星の夕焼けは、何色に見える？",
+  "type": "explainer",
+  "category": ["science", "daily"],
+  "tags": ["光", "空", "宇宙"],
+  "thumbnail": "/images/blue-sky/thumbnail.webp",
+  "heroImage": "/images/blue-sky/hero.webp",
+  "heroAlt": "濃い青から白へ段階的に変わる、空の色のグラフィック",
+  "theme": {
+    "accent": "#0e4ea0"
+  },
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "readingTime": 2,
+  "sample": true,
+  "review": {
+    "aiAssisted": true,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "relatedArticles": [],
+  "sources": [
+    {
+      "id": "nasa-blue-sky",
+      "title": "Why Is the Sky Blue?",
+      "publisher": "NASA Space Place",
+      "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "波長の短い青い光は、空気の分子によって他の色より強く散乱される",
+          "section": "昼の空が青い理由"
+        },
+        {
+          "text": "火星では、昼の空がオレンジ色や赤みを帯び、日没時は太陽の周りが青灰色になる",
+          "section": "火星では逆になる"
+        }
+      ]
+    }
+  ]
+}

@@ -18,11 +18,7 @@
   "status": "published",
   "readingTime": 2,
   "sample": true,
-  "review": {
-    "aiAssisted": true,
-    "reviewedBy": null,
-    "reviewedAt": null
-  },
+  "aiAssisted": true,
   "relatedArticles": [],
   "sources": [
     {

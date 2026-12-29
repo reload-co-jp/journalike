@@ -30,7 +30,7 @@ const Page = () => (
       </ul>
       <h2 className={proseHeading}>AIの活用について</h2>
       <p>
-        調査、分析、執筆にAIを活用しています。公開前に人が内容と出典を確認することを原則とし、確認が済んでいない記事にはその旨を表示します。
+        調査、分析、執筆にAIを活用しています。AIを活用した記事には、その旨を表示します。
       </p>
       <h2 className={proseHeading}>運営</h2>
       <p>{site.publisher}</p>

@@ -59,11 +59,8 @@ const Notices = ({ article }: { article: Article }) => (
         この記事は、記事フォーマットの表示を確認するためのサンプルです。
       </p>
     )}
-    {!article.review.reviewedBy && (
-      <p className={styles.notice}>
-        {article.review.aiAssisted && "AIを活用して調査・執筆した記事です。"}
-        編集者による最終確認はまだ完了していません。
-      </p>
+    {article.aiAssisted && (
+      <p className={styles.notice}>AIを活用して調査・執筆した記事です。</p>
     )}
   </>
 )

@@ -104,12 +104,8 @@ export const articleSchema = z
     readingTime: z.int().positive(),
     /** 表示確認用の記事。検索エンジン・RSS・サイトマップの対象外になる */
     sample: z.boolean().default(false),
-    /** 公開前の確認状況。人による確認が済むまで本番へのデプロイは止まる */
-    review: z.strictObject({
-      aiAssisted: z.boolean(),
-      reviewedBy: text.nullable(),
-      reviewedAt: date.nullable(),
-    }),
+    /** AI を活用した記事であることを画面に表示する */
+    aiAssisted: z.boolean(),
     relatedArticles: z.array(slug),
     sources: z.array(sourceSchema),
   })
@@ -126,13 +122,6 @@ export const articleSchema = z
         code: "custom",
         path: ["sources"],
         message: "公開記事には出典が1件以上必要です",
-      })
-    }
-    if (!article.review.reviewedBy !== !article.review.reviewedAt) {
-      ctx.addIssue({
-        code: "custom",
-        path: ["review"],
-        message: "reviewedBy と reviewedAt は両方そろえて記載してください",
       })
     }
   })

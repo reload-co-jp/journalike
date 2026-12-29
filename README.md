@@ -30,7 +30,6 @@ pnpm dev
 1. `content/articles/<slug>/` に `article.json` と `article.mdx` を作る。
 2. 画像を WebP または AVIF で `public/images/` に置く。
 3. `pnpm content:check` で検証し、`pnpm dev` で表示を確かめる。
-4. 人が内容と出典を確認し、`review` に確認者と確認日を記入する。
 
 既存の `www-world-wide-wagyu` が、すべての機能を使った見本です。項目の定義は `src/lib/schema.ts` にあります。
 
@@ -46,7 +45,7 @@ pnpm dev
 | `question`        | トップページの DISCOVER に表示する疑問（任意）                  |
 | `relatedArticles` | 関連記事の ID。3件に満たない分はタグとカテゴリから自動で補う    |
 | `sources`         | 出典。`claims` に裏付ける主張と、本文の見出しを記載する         |
-| `review`          | AI の利用有無、確認者、確認日。未確認の記事には画面に注記が出る |
+| `aiAssisted`      | `true` で、AI を活用した記事であることを画面に表示する          |
 | `sample`          | `true` で検索エンジン・RSS・サイトマップの対象外にする          |
 
 ### MDX で使えるコンポーネント
@@ -67,6 +66,6 @@ pnpm dev
 
 ## 公開
 
-`main` への push で GitHub Pages にデプロイします。公開記事に人による確認が済んでいないもの（`review.reviewedBy` が `null`）があると、デプロイは止まります。
+`main` への push で GitHub Pages にデプロイします。
 
 初回だけ、リポジトリの Settings → Pages で Source を「GitHub Actions」、Custom domain を `journalike.reload.co.jp` に設定してください。

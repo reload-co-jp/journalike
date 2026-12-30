@@ -1,0 +1,474 @@
+{
+  "id": "shochu-booms-and-new-aromas",
+  "slug": "shochu-booms-and-new-aromas",
+  "title": "焼酎から、なぜ果物の香りがするのか？",
+  "subtitle": "約500年の歴史から「香り系」の仕組み、飲み方の提案まで",
+  "description": "伝来から黒麴と二次仕込みの確立、戦後のブームまで、焼酎の約500年をたどる。果物が香る「香り系焼酎」の仕組みを統計と論文から調べ、お湯割りやソーダ割りのこつ、飲み比べなどの楽しみ方も提案する。",
+  "issue": 2,
+  "kicker": "Shochu – Waves of Aroma",
+  "question": "果物を使わない芋焼酎から、なぜライチの香りがする？",
+  "type": "feature",
+  "category": ["culture", "history", "daily", "science"],
+  "tags": ["焼酎", "食文化", "日本", "香り", "お酒"],
+  "thumbnail": "/images/shochu/thumbnail.webp",
+  "heroImage": "/images/shochu/hero.webp",
+  "heroAlt": "グラスから立ちのぼる3本の波が、上に向かって色とりどりの丸い粒に変わっていくグラフィック",
+  "heroCaption": "3度のブームを波に、新しい香りを粒に見立てて制作したグラフィック。",
+  "theme": {
+    "accent": "#9a4a0c",
+    "hero": "cover"
+  },
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "status": "published",
+  "readingTime": 17,
+  "sample": false,
+  "aiAssisted": true,
+  "relatedArticles": ["www-world-wide-wagyu"],
+  "sources": [
+    {
+      "id": "nta-koji-shochu",
+      "title": "「日本の伝統的なこうじ菌を使った酒造り」調査報告 焼酎・泡盛の歴史",
+      "publisher": "国税庁",
+      "url": "https://www.nta.go.jp/taxes/sake/koujikin/pdf/0021012-102_04.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "1546年にポルトガル人船長が、薩摩で米から造る蒸留酒を記録した",
+          "section": "焼酎はどこから来たのか"
+        },
+        {
+          "text": "サツマイモは1705年に薩摩の山川へ伝わり、1795年の文献に芋焼酎の製法が記されている",
+          "section": "米の酒から、芋の酒へ"
+        },
+        {
+          "text": "二次仕込みと黒麴菌の導入により、芋焼酎の安定した発酵が可能になった",
+          "section": "腐らせない技術が、産業を生んだ"
+        },
+        {
+          "text": "大分県では1951年の麦の統制撤廃を機に麦焼酎造りが本格化し、優れた麦麴の製法は1970年代に開発された",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        }
+      ]
+    },
+    {
+      "id": "sameshima-nta",
+      "title": "「日本の伝統的なこうじ菌を使った酒造り」調査報告 革新的焼酎製造法を生み出した歴史的背景（鮫島吉廣）",
+      "publisher": "国税庁",
+      "url": "https://www.nta.go.jp/taxes/sake/koujikin/pdf/0021012-102_01.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "明治の見聞記では、芋焼酎は臭気があり、米焼酎より下等とされた",
+          "section": "米の酒から、芋の酒へ"
+        },
+        {
+          "text": "1899年に自家醸造が禁止され、日露戦争後に焼酎だけが急激に伸びたが、過剰生産で市場が混乱した",
+          "section": "日露戦争後にもあった、忘れられたブーム"
+        }
+      ]
+    },
+    {
+      "id": "setoguchi-2020",
+      "title": "芋焼酎における製造条件と酒質分析値および香味の関連性に関する研究",
+      "publisher": "鹿児島大学",
+      "url": "https://ir.kagoshima-u.ac.jp/record/15478/files/Diss_%E7%80%AC%E6%88%B8%E5%8F%A3_%E6%99%BA%E5%AD%90_RNK139_2020.pdf",
+      "publishedAt": "2020",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "1559年の郡山八幡神社の落書きが、国内に現存する焼酎に関する最古の記録である",
+          "section": "焼酎はどこから来たのか"
+        },
+        {
+          "text": "一次もろみは約1週間、二次もろみは約10日間発酵させる",
+          "section": "腐らせない技術が、産業を生んだ"
+        }
+      ]
+    },
+    {
+      "id": "nta-tokyo-shochu",
+      "title": "焼酎に関するもの",
+      "publisher": "東京国税局",
+      "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-shochu.htm",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "日本で初めて連続式蒸留焼酎が製造されたのは1900年頃といわれる",
+          "section": "腐らせない技術が、産業を生んだ"
+        }
+      ]
+    },
+    {
+      "id": "nakano-2007",
+      "title": "地域ブランドと産業振興 ～本格焼酎産業の地域ブランドづくり～",
+      "publisher": "熊本学園大学「社会関係研究」第12巻第2号",
+      "url": "https://kumagaku.repo.nii.ac.jp/record/616/files/shakai12%282%29-01.pdf",
+      "publishedAt": "2007-03",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "1960年代の本格焼酎は県外出荷が少なく、基本的に地域で造られ地域で消費されていた",
+          "section": "焼酎ブームは何回あったのか"
+        },
+        {
+          "text": "1970年代初頭に「さつま白波」が福岡市場で第1次ブームを起こし、お湯割りの飲みやすさが受け入れられた",
+          "section": "第1次ブーム：お湯割りが県境を越えた"
+        },
+        {
+          "text": "第2次ブームでは減圧蒸留法などの技術革新でソフト化が進み、麦焼酎が東京市場へ広がった",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        },
+        {
+          "text": "第3次ブームを主導したのは芋焼酎で、2003年に焼酎と清酒の課税移出数量が逆転した",
+          "section": "第3次ブーム：芋の個性が主役になった"
+        }
+      ]
+    },
+    {
+      "id": "nta-shiori-2025",
+      "title": "酒のしおり 酒類課税数量の推移（国税局分及び税関分の合計）",
+      "publisher": "国税庁",
+      "url": "https://www.nta.go.jp/taxes/sake/shiori-gaikyo/shiori/2025/pdf/0013-1.pdf",
+      "publishedAt": "2025",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "単式蒸留焼酎の課税数量は1975年度の7万3,000kLから1985年度に26万kLへ増えた",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        },
+        {
+          "text": "2003年度に焼酎の合計が清酒を上回り、単式蒸留焼酎は2007年度に56万9,000kLでピークを迎えた",
+          "section": "第3次ブーム：芋の個性が主役になった"
+        }
+      ]
+    },
+    {
+      "id": "maff-imo-r7",
+      "title": "いも・でん粉に関する資料 焼酎の出荷状況",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/seisan/tokusan/imo/attach/pdf/r7shiryo-15.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "単式蒸留焼酎の課税数量は2024年度に35万3,062kLだった",
+          "section": "香り系は「第4次ブーム」なのか"
+        }
+      ]
+    },
+    {
+      "id": "jetro-sanwa",
+      "title": "三和酒類株式会社",
+      "publisher": "日本貿易振興機構（JETRO）大分",
+      "url": "https://www.jetro.go.jp/jetro/japan/oita/industry/brewery/sanwa_shurui.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "麦焼酎「いいちこ」は1979年に生まれた",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        }
+      ]
+    },
+    {
+      "id": "toyokeizai-iichiko",
+      "title": "大分の「いいちこ」を世界に広める思いとは",
+      "publisher": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/154997",
+      "publishedAt": "2017-02-01",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "1979年頃の焼酎は、においやくせが嫌がられていた",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        }
+      ]
+    },
+    {
+      "id": "dime-2024",
+      "title": "芋なのに香りは柑橘系？若者や女性のニーズにハマる「香り系焼酎」にヒットの予感",
+      "publisher": "@DIME",
+      "url": "https://dime.jp/genre/1764315/",
+      "publishedAt": "2024-04-05",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "2000年代のブームを第3次とすれば、香り系焼酎は第4次ブームの予感がする",
+          "section": "焼酎ブームは何回あったのか"
+        }
+      ]
+    },
+    {
+      "id": "dime-2022",
+      "title": "クラフトジンに続くか？次世代焼酎から生まれる焼酎の第3次ブーム",
+      "publisher": "@DIME",
+      "url": "https://dime.jp/genre/1323929/",
+      "publishedAt": "2022-02-22",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "1980年代の甲類焼酎のブームを第1次、近年の次世代焼酎を第3次と数える",
+          "section": "焼酎ブームは何回あったのか"
+        },
+        {
+          "text": "国分酒造は2018年に「フラミンゴオレンジ」を発売した",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "香り付けの副素材が入ると焼酎とは認められず、香りは原料や酵母などに由来する",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        }
+      ]
+    },
+    {
+      "id": "hamada-2020",
+      "title": "本格芋焼酎「だいやめ～DAIYAME～」がISCでダブルゴールド受賞！",
+      "publisher": "浜田酒造（共同通信PRワイヤー）",
+      "url": "https://kyodonewsprwire.jp/prwfile/release/M104785/202004169067/_prw_OR1fl_75hnODZ1.pdf",
+      "publishedAt": "2020-04-17",
+      "accessedAt": "2026-12-30",
+      "type": "primary",
+      "claims": [
+        {
+          "text": "「だいやめ」は2018年に発売され、独自の熟成法による「香熟芋」でライチのような香りを実現した",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "2019年のIWSCで焼酎部門の最高賞を受賞した",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        }
+      ]
+    },
+    {
+      "id": "agrinews-2026",
+      "title": "＜ピックアップ サツマイモ＞芋焼酎、フレーバー系で人気再び",
+      "publisher": "日本農業新聞",
+      "url": "https://www.agrinews.co.jp/economy/index/416117",
+      "publishedAt": "2026-11-02",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "「だいやめ」は炭酸割りを前面に押し出し、販売数量は3年前の9倍に伸びた",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "鹿児島県の芋焼酎の2025年度の出荷量は5万7,713kLで、13年ぶりに前年度を上回った",
+          "section": "香り系は「第4次ブーム」なのか"
+        }
+      ]
+    },
+    {
+      "id": "kamiwatari-2011",
+      "title": "芋焼酎の香りに及ぼすサツマイモ品種の影響",
+      "publisher": "生物工学会誌 第89巻第12号",
+      "url": "https://www.sbj.or.jp/wp-content/uploads/file/sbj/8912/8912_tokushu_3.pdf",
+      "publishedAt": "2011",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "サツマイモに由来するモノテルペンアルコールのうち、リナロールは40ppbという低い濃度で感じられ、花や柑橘にたとえられる",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        },
+        {
+          "text": "サツマイモの品種によって、芋焼酎の香りのタイプは異なる",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        }
+      ]
+    },
+    {
+      "id": "takamine-2026",
+      "title": "焼酎の香味に寄与する成分の探索",
+      "publisher": "鹿児島大学農学部",
+      "url": "https://www.agri.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/03/03_03_takamine.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "製麴開始後約17時間の盛り麴を用いると、通常の出麴よりもフルーツ様の香りが強い芋焼酎ができた",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        }
+      ]
+    },
+    {
+      "id": "nissyoku-2026",
+      "title": "本格焼酎特集：国内でもカクテルメニューに バー市場開拓の動き",
+      "publisher": "日本食糧新聞",
+      "url": "https://news.nissyoku.co.jp/news/oya20260415110558706",
+      "publishedAt": "2026-05-11",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "香り系焼酎はトレンドとして定着し、独立した売場も目立つようになった",
+          "section": "香り系は「第4次ブーム」なのか"
+        },
+        {
+          "text": "2025年の本格焼酎の課税移出数量は33万1,451kLで、前年より2.7%減った",
+          "section": "香り系は「第4次ブーム」なのか"
+        }
+      ]
+    },
+    {
+      "id": "machimogu-2026",
+      "title": "鹿児島県酒造組合に聞く、芋焼酎の選び方と飲み方",
+      "publisher": "まちもぐ",
+      "url": "https://machimogu.jp/features/kagoshima-shochu-kaori",
+      "publishedAt": "2026-10-20",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "鹿児島県酒造組合が監修した香り表は、本格焼酎の香りを12に整理している",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "鹿児島県の焼酎の出荷量を押し上げたのは県外と海外だった",
+          "section": "香り系は「第4次ブーム」なのか"
+        },
+        {
+          "text": "焼酎は水や湯、炭酸で割るのが主流で、造り手も割って飲むことを前提に造っている",
+          "section": "割り方で変わる、焼酎の飲み方"
+        }
+      ]
+    },
+    {
+      "id": "bluebacks-2023",
+      "title": "「お湯割りの焼酎」を“圧倒的に美味しく飲む”ためのスゴい方法（鮫島吉廣、高峯和則）",
+      "publisher": "講談社ブルーバックス",
+      "url": "https://gendai.media/articles/-/103665",
+      "publishedAt": "2023-01",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "湯を先に入れると対流が起き、40〜45℃の飲み頃が長続きする。水割りは焼酎を先に入れると混ざりやすい",
+          "section": "お湯割りは、湯が先"
+        }
+      ]
+    },
+    {
+      "id": "serai-kuramoto",
+      "title": "焼酎蔵元の“ふだん”の飲み方",
+      "publisher": "サライ.jp",
+      "url": "https://serai.jp/gourmet/1283786",
+      "publishedAt": "2026-10-14",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "天草の蔵元は、湯を85℃ほどに下げてから酒器に注ぐ",
+          "section": "お湯割りは、湯が先"
+        },
+        {
+          "text": "ソーダは氷に当てると炭酸が抜ける",
+          "section": "ソーダ割りは、冷たさが命"
+        }
+      ]
+    },
+    {
+      "id": "serai-oyuwari",
+      "title": "いつもの焼酎が劇的に旨くなる、名店秘伝の「お湯割り」の作り方",
+      "publisher": "サライ.jp",
+      "url": "https://serai.jp/gourmet/1235773",
+      "publishedAt": "2025-12-11",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "炭酸ガスは冷たいほうが抜けにくく、焼酎と氷をよく混ぜて冷やしてからソーダを注ぐとよい",
+          "section": "ソーダ割りは、冷たさが命"
+        }
+      ]
+    },
+    {
+      "id": "walkerplus-2022",
+      "title": "ライチのような香りがする芋焼酎!? 鹿児島本格焼酎ソーダ割りを深掘り！",
+      "publisher": "ウォーカープラス",
+      "url": "https://www.walkerplus.com/article/1077875",
+      "publishedAt": "2022-04-04",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "「だいやめ」のおすすめの割り方は、焼酎4に対してソーダ6である",
+          "section": "ソーダ割りは、冷たさが命"
+        },
+        {
+          "text": "ソーダ割りには、から揚げやピザ、ポテトチップスが合う",
+          "section": "4. 料理と、温度で合わせる"
+        }
+      ]
+    },
+    {
+      "id": "hamada-2020-cool",
+      "title": "本格芋焼酎「だいやめ～DAIYAME～25度720ml瓶」新発売！",
+      "publisher": "濵田酒造（共同通信PRワイヤー）",
+      "url": "https://kyodonewsprwire.jp/prwfile/release/M104785/202006120839/_prw_PR1fl_6OPvWukC.pdf",
+      "publishedAt": "2020-06-15",
+      "accessedAt": "2026-12-30",
+      "type": "primary",
+      "claims": [
+        {
+          "text": "瓶ごと4℃程度に冷やし、ワイングラスにストレートで注ぐ「クールだいやめ」を提案した",
+          "section": "ソーダ割りは、冷たさが命"
+        }
+      ]
+    },
+    {
+      "id": "kumamoto-nta-2026",
+      "title": "焼酎イベント参加者に聞いた焼酎炭酸割りに関する小規模嗜好調査結果（第2版）",
+      "publisher": "熊本国税局",
+      "url": "https://www.nta.go.jp/about/organization/kumamoto/sake/kanpyo/r07/pdf/07.pdf",
+      "publishedAt": "2026-04",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "回答者216人のうち100人が、最も好きな飲み方にソーダ割りを挙げた",
+          "section": "ソーダ割りは、冷たさが命"
+        },
+        {
+          "text": "一般的な甘藷と特徴的な甘藷の焼酎の好みは、98人と107人に分かれた",
+          "section": "3. 香りに、名前をつける"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-guideline",
+      "title": "健康に配慮した飲酒に関するガイドライン",
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/12200000/001211974.pdf",
+      "publishedAt": "2024-02",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "純アルコール量は、摂取量×度数/100×0.8で計算する",
+          "section": "量を知って、長く楽しむ"
+        },
+        {
+          "text": "生活習慣病のリスクを高める量は、1日あたり男性40g以上、女性20g以上である",
+          "section": "量を知って、長く楽しむ"
+        }
+      ]
+    }
+  ]
+}

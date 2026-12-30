@@ -2,8 +2,8 @@
   "id": "shochu-booms-and-new-aromas",
   "slug": "shochu-booms-and-new-aromas",
   "title": "焼酎から、なぜ果物の香りがするのか？",
-  "subtitle": "3度のブームの歴史と、「香り系」という新しい流れ",
-  "description": "お湯割り、いいちこ、芋焼酎。過去3度の焼酎ブームで何が変わったのかをたどり、ライチやバナナが香る「香り系焼酎」の仕組みと、第4次ブームと呼べるのかを、統計と論文をもとに調べる。",
+  "subtitle": "約500年の造りの歴史、3度のブーム、「香り系」という新しい流れ",
+  "description": "約500年前の伝来から、黒麴と二次仕込みの確立、日露戦争後や戦後のブームまで、焼酎の造りと普及の歴史をたどる。ライチやバナナが香る「香り系焼酎」の仕組みと、第4次ブームと呼べるのかを、統計と論文をもとに調べる。",
   "issue": 2,
   "kicker": "Shochu – Waves of Aroma",
   "question": "果物を使わない芋焼酎から、なぜライチの香りがする？",
@@ -21,11 +21,91 @@
   "publishedAt": "2026-12-30",
   "updatedAt": "2026-12-30",
   "status": "published",
-  "readingTime": 8,
+  "readingTime": 13,
   "sample": false,
   "aiAssisted": true,
   "relatedArticles": ["www-world-wide-wagyu"],
   "sources": [
+    {
+      "id": "nta-koji-shochu",
+      "title": "「日本の伝統的なこうじ菌を使った酒造り」調査報告 焼酎・泡盛の歴史",
+      "publisher": "国税庁",
+      "url": "https://www.nta.go.jp/taxes/sake/koujikin/pdf/0021012-102_04.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "1546年にポルトガル人船長が、薩摩で米から造る蒸留酒を記録した",
+          "section": "焼酎はどこから来たのか"
+        },
+        {
+          "text": "サツマイモは1705年に薩摩の山川へ伝わり、1795年の文献に芋焼酎の製法が記されている",
+          "section": "米の酒から、芋の酒へ"
+        },
+        {
+          "text": "二次仕込みと黒麴菌の導入により、芋焼酎の安定した発酵が可能になった",
+          "section": "腐らせない技術が、産業を生んだ"
+        },
+        {
+          "text": "大分県では1951年の麦の統制撤廃を機に麦焼酎造りが本格化し、優れた麦麴の製法は1970年代に開発された",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        }
+      ]
+    },
+    {
+      "id": "sameshima-nta",
+      "title": "「日本の伝統的なこうじ菌を使った酒造り」調査報告 革新的焼酎製造法を生み出した歴史的背景（鮫島吉廣）",
+      "publisher": "国税庁",
+      "url": "https://www.nta.go.jp/taxes/sake/koujikin/pdf/0021012-102_01.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "明治の見聞記では、芋焼酎は臭気があり、米焼酎より下等とされた",
+          "section": "米の酒から、芋の酒へ"
+        },
+        {
+          "text": "1899年に自家醸造が禁止され、日露戦争後に焼酎だけが急激に伸びたが、過剰生産で市場が混乱した",
+          "section": "日露戦争後にもあった、忘れられたブーム"
+        }
+      ]
+    },
+    {
+      "id": "setoguchi-2020",
+      "title": "芋焼酎における製造条件と酒質分析値および香味の関連性に関する研究",
+      "publisher": "鹿児島大学",
+      "url": "https://ir.kagoshima-u.ac.jp/record/15478/files/Diss_%E7%80%AC%E6%88%B8%E5%8F%A3_%E6%99%BA%E5%AD%90_RNK139_2020.pdf",
+      "publishedAt": "2020",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "1559年の郡山八幡神社の落書きが、国内に現存する焼酎に関する最古の記録である",
+          "section": "焼酎はどこから来たのか"
+        },
+        {
+          "text": "一次もろみは約1週間、二次もろみは約10日間発酵させる",
+          "section": "腐らせない技術が、産業を生んだ"
+        }
+      ]
+    },
+    {
+      "id": "nta-tokyo-shochu",
+      "title": "焼酎に関するもの",
+      "publisher": "東京国税局",
+      "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-shochu.htm",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "日本で初めて連続式蒸留焼酎が製造されたのは1900年頃といわれる",
+          "section": "腐らせない技術が、産業を生んだ"
+        }
+      ]
+    },
     {
       "id": "nakano-2007",
       "title": "地域ブランドと産業振興 ～本格焼酎産業の地域ブランドづくり～",
@@ -35,6 +115,10 @@
       "accessedAt": "2026-12-30",
       "type": "academic",
       "claims": [
+        {
+          "text": "1960年代の本格焼酎は県外出荷が少なく、基本的に地域で造られ地域で消費されていた",
+          "section": "焼酎ブームは何回あったのか"
+        },
         {
           "text": "1970年代初頭に「さつま白波」が福岡市場で第1次ブームを起こし、お湯割りの飲みやすさが受け入れられた",
           "section": "第1次ブーム：お湯割りが県境を越えた"

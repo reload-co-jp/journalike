@@ -2,8 +2,8 @@
   "id": "shochu-booms-and-new-aromas",
   "slug": "shochu-booms-and-new-aromas",
   "title": "焼酎から、なぜ果物の香りがするのか？",
-  "subtitle": "約500年の造りの歴史、3度のブーム、「香り系」という新しい流れ",
-  "description": "約500年前の伝来から、黒麴と二次仕込みの確立、日露戦争後や戦後のブームまで、焼酎の造りと普及の歴史をたどる。ライチやバナナが香る「香り系焼酎」の仕組みと、第4次ブームと呼べるのかを、統計と論文をもとに調べる。",
+  "subtitle": "約500年の歴史から「香り系」の仕組み、飲み方の提案まで",
+  "description": "伝来から黒麴と二次仕込みの確立、戦後のブームまで、焼酎の約500年をたどる。果物が香る「香り系焼酎」の仕組みを統計と論文から調べ、お湯割りやソーダ割りのこつ、飲み比べなどの楽しみ方も提案する。",
   "issue": 2,
   "kicker": "Shochu – Waves of Aroma",
   "question": "果物を使わない芋焼酎から、なぜライチの香りがする？",
@@ -21,7 +21,7 @@
   "publishedAt": "2026-12-30",
   "updatedAt": "2026-12-30",
   "status": "published",
-  "readingTime": 13,
+  "readingTime": 17,
   "sample": false,
   "aiAssisted": true,
   "relatedArticles": ["www-world-wide-wagyu"],
@@ -342,6 +342,131 @@
         {
           "text": "鹿児島県の焼酎の出荷量を押し上げたのは県外と海外だった",
           "section": "香り系は「第4次ブーム」なのか"
+        },
+        {
+          "text": "焼酎は水や湯、炭酸で割るのが主流で、造り手も割って飲むことを前提に造っている",
+          "section": "割り方で変わる、焼酎の飲み方"
+        }
+      ]
+    },
+    {
+      "id": "bluebacks-2023",
+      "title": "「お湯割りの焼酎」を“圧倒的に美味しく飲む”ためのスゴい方法（鮫島吉廣、高峯和則）",
+      "publisher": "講談社ブルーバックス",
+      "url": "https://gendai.media/articles/-/103665",
+      "publishedAt": "2023-01",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "湯を先に入れると対流が起き、40〜45℃の飲み頃が長続きする。水割りは焼酎を先に入れると混ざりやすい",
+          "section": "お湯割りは、湯が先"
+        }
+      ]
+    },
+    {
+      "id": "serai-kuramoto",
+      "title": "焼酎蔵元の“ふだん”の飲み方",
+      "publisher": "サライ.jp",
+      "url": "https://serai.jp/gourmet/1283786",
+      "publishedAt": "2026-10-14",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "天草の蔵元は、湯を85℃ほどに下げてから酒器に注ぐ",
+          "section": "お湯割りは、湯が先"
+        },
+        {
+          "text": "ソーダは氷に当てると炭酸が抜ける",
+          "section": "ソーダ割りは、冷たさが命"
+        }
+      ]
+    },
+    {
+      "id": "serai-oyuwari",
+      "title": "いつもの焼酎が劇的に旨くなる、名店秘伝の「お湯割り」の作り方",
+      "publisher": "サライ.jp",
+      "url": "https://serai.jp/gourmet/1235773",
+      "publishedAt": "2025-12-11",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "炭酸ガスは冷たいほうが抜けにくく、焼酎と氷をよく混ぜて冷やしてからソーダを注ぐとよい",
+          "section": "ソーダ割りは、冷たさが命"
+        }
+      ]
+    },
+    {
+      "id": "walkerplus-2022",
+      "title": "ライチのような香りがする芋焼酎!? 鹿児島本格焼酎ソーダ割りを深掘り！",
+      "publisher": "ウォーカープラス",
+      "url": "https://www.walkerplus.com/article/1077875",
+      "publishedAt": "2022-04-04",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "「だいやめ」のおすすめの割り方は、焼酎4に対してソーダ6である",
+          "section": "ソーダ割りは、冷たさが命"
+        },
+        {
+          "text": "ソーダ割りには、から揚げやピザ、ポテトチップスが合う",
+          "section": "4. 料理と、温度で合わせる"
+        }
+      ]
+    },
+    {
+      "id": "hamada-2020-cool",
+      "title": "本格芋焼酎「だいやめ～DAIYAME～25度720ml瓶」新発売！",
+      "publisher": "濵田酒造（共同通信PRワイヤー）",
+      "url": "https://kyodonewsprwire.jp/prwfile/release/M104785/202006120839/_prw_PR1fl_6OPvWukC.pdf",
+      "publishedAt": "2020-06-15",
+      "accessedAt": "2026-12-30",
+      "type": "primary",
+      "claims": [
+        {
+          "text": "瓶ごと4℃程度に冷やし、ワイングラスにストレートで注ぐ「クールだいやめ」を提案した",
+          "section": "ソーダ割りは、冷たさが命"
+        }
+      ]
+    },
+    {
+      "id": "kumamoto-nta-2026",
+      "title": "焼酎イベント参加者に聞いた焼酎炭酸割りに関する小規模嗜好調査結果（第2版）",
+      "publisher": "熊本国税局",
+      "url": "https://www.nta.go.jp/about/organization/kumamoto/sake/kanpyo/r07/pdf/07.pdf",
+      "publishedAt": "2026-04",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "回答者216人のうち100人が、最も好きな飲み方にソーダ割りを挙げた",
+          "section": "ソーダ割りは、冷たさが命"
+        },
+        {
+          "text": "一般的な甘藷と特徴的な甘藷の焼酎の好みは、98人と107人に分かれた",
+          "section": "3. 香りに、名前をつける"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-guideline",
+      "title": "健康に配慮した飲酒に関するガイドライン",
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/12200000/001211974.pdf",
+      "publishedAt": "2024-02",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "純アルコール量は、摂取量×度数/100×0.8で計算する",
+          "section": "量を知って、長く楽しむ"
+        },
+        {
+          "text": "生活習慣病のリスクを高める量は、1日あたり男性40g以上、女性20g以上である",
+          "section": "量を知って、長く楽しむ"
         }
       ]
     }

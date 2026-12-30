@@ -1,0 +1,265 @@
+{
+  "id": "shochu-booms-and-new-aromas",
+  "slug": "shochu-booms-and-new-aromas",
+  "title": "焼酎から、なぜ果物の香りがするのか？",
+  "subtitle": "3度のブームの歴史と、「香り系」という新しい流れ",
+  "description": "お湯割り、いいちこ、芋焼酎。過去3度の焼酎ブームで何が変わったのかをたどり、ライチやバナナが香る「香り系焼酎」の仕組みと、第4次ブームと呼べるのかを、統計と論文をもとに調べる。",
+  "issue": 2,
+  "kicker": "Shochu – Waves of Aroma",
+  "question": "果物を使わない芋焼酎から、なぜライチの香りがする？",
+  "type": "feature",
+  "category": ["culture", "history", "daily", "science"],
+  "tags": ["焼酎", "食文化", "日本", "香り", "お酒"],
+  "thumbnail": "/images/shochu/thumbnail.webp",
+  "heroImage": "/images/shochu/hero.webp",
+  "heroAlt": "グラスから立ちのぼる3本の波が、上に向かって色とりどりの丸い粒に変わっていくグラフィック",
+  "heroCaption": "3度のブームを波に、新しい香りを粒に見立てて制作したグラフィック。",
+  "theme": {
+    "accent": "#9a4a0c",
+    "hero": "cover"
+  },
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "status": "published",
+  "readingTime": 8,
+  "sample": false,
+  "aiAssisted": true,
+  "relatedArticles": ["www-world-wide-wagyu"],
+  "sources": [
+    {
+      "id": "nakano-2007",
+      "title": "地域ブランドと産業振興 ～本格焼酎産業の地域ブランドづくり～",
+      "publisher": "熊本学園大学「社会関係研究」第12巻第2号",
+      "url": "https://kumagaku.repo.nii.ac.jp/record/616/files/shakai12%282%29-01.pdf",
+      "publishedAt": "2007-03",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "1970年代初頭に「さつま白波」が福岡市場で第1次ブームを起こし、お湯割りの飲みやすさが受け入れられた",
+          "section": "第1次ブーム：お湯割りが県境を越えた"
+        },
+        {
+          "text": "第2次ブームでは減圧蒸留法などの技術革新でソフト化が進み、麦焼酎が東京市場へ広がった",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        },
+        {
+          "text": "第3次ブームを主導したのは芋焼酎で、2003年に焼酎と清酒の課税移出数量が逆転した",
+          "section": "第3次ブーム：芋の個性が主役になった"
+        }
+      ]
+    },
+    {
+      "id": "nta-shiori-2025",
+      "title": "酒のしおり 酒類課税数量の推移（国税局分及び税関分の合計）",
+      "publisher": "国税庁",
+      "url": "https://www.nta.go.jp/taxes/sake/shiori-gaikyo/shiori/2025/pdf/0013-1.pdf",
+      "publishedAt": "2025",
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "単式蒸留焼酎の課税数量は1975年度の7万3,000kLから1985年度に26万kLへ増えた",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        },
+        {
+          "text": "2003年度に焼酎の合計が清酒を上回り、単式蒸留焼酎は2007年度に56万9,000kLでピークを迎えた",
+          "section": "第3次ブーム：芋の個性が主役になった"
+        }
+      ]
+    },
+    {
+      "id": "maff-imo-r7",
+      "title": "いも・でん粉に関する資料 焼酎の出荷状況",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/seisan/tokusan/imo/attach/pdf/r7shiryo-15.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "単式蒸留焼酎の課税数量は2024年度に35万3,062kLだった",
+          "section": "香り系は「第4次ブーム」なのか"
+        }
+      ]
+    },
+    {
+      "id": "jetro-sanwa",
+      "title": "三和酒類株式会社",
+      "publisher": "日本貿易振興機構（JETRO）大分",
+      "url": "https://www.jetro.go.jp/jetro/japan/oita/industry/brewery/sanwa_shurui.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "official",
+      "claims": [
+        {
+          "text": "麦焼酎「いいちこ」は1979年に生まれた",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        }
+      ]
+    },
+    {
+      "id": "toyokeizai-iichiko",
+      "title": "大分の「いいちこ」を世界に広める思いとは",
+      "publisher": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/154997",
+      "publishedAt": "2017-02-01",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "1979年頃の焼酎は、においやくせが嫌がられていた",
+          "section": "第2次ブーム：「くせのなさ」が東京を動かした"
+        }
+      ]
+    },
+    {
+      "id": "dime-2024",
+      "title": "芋なのに香りは柑橘系？若者や女性のニーズにハマる「香り系焼酎」にヒットの予感",
+      "publisher": "@DIME",
+      "url": "https://dime.jp/genre/1764315/",
+      "publishedAt": "2024-04-05",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "2000年代のブームを第3次とすれば、香り系焼酎は第4次ブームの予感がする",
+          "section": "焼酎ブームは何回あったのか"
+        }
+      ]
+    },
+    {
+      "id": "dime-2022",
+      "title": "クラフトジンに続くか？次世代焼酎から生まれる焼酎の第3次ブーム",
+      "publisher": "@DIME",
+      "url": "https://dime.jp/genre/1323929/",
+      "publishedAt": "2022-02-22",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "1980年代の甲類焼酎のブームを第1次、近年の次世代焼酎を第3次と数える",
+          "section": "焼酎ブームは何回あったのか"
+        },
+        {
+          "text": "国分酒造は2018年に「フラミンゴオレンジ」を発売した",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "香り付けの副素材が入ると焼酎とは認められず、香りは原料や酵母などに由来する",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        }
+      ]
+    },
+    {
+      "id": "hamada-2020",
+      "title": "本格芋焼酎「だいやめ～DAIYAME～」がISCでダブルゴールド受賞！",
+      "publisher": "浜田酒造（共同通信PRワイヤー）",
+      "url": "https://kyodonewsprwire.jp/prwfile/release/M104785/202004169067/_prw_OR1fl_75hnODZ1.pdf",
+      "publishedAt": "2020-04-17",
+      "accessedAt": "2026-12-30",
+      "type": "primary",
+      "claims": [
+        {
+          "text": "「だいやめ」は2018年に発売され、独自の熟成法による「香熟芋」でライチのような香りを実現した",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "2019年のIWSCで焼酎部門の最高賞を受賞した",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        }
+      ]
+    },
+    {
+      "id": "agrinews-2026",
+      "title": "＜ピックアップ サツマイモ＞芋焼酎、フレーバー系で人気再び",
+      "publisher": "日本農業新聞",
+      "url": "https://www.agrinews.co.jp/economy/index/416117",
+      "publishedAt": "2026-11-02",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "「だいやめ」は炭酸割りを前面に押し出し、販売数量は3年前の9倍に伸びた",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "鹿児島県の芋焼酎の2025年度の出荷量は5万7,713kLで、13年ぶりに前年度を上回った",
+          "section": "香り系は「第4次ブーム」なのか"
+        }
+      ]
+    },
+    {
+      "id": "kamiwatari-2011",
+      "title": "芋焼酎の香りに及ぼすサツマイモ品種の影響",
+      "publisher": "生物工学会誌 第89巻第12号",
+      "url": "https://www.sbj.or.jp/wp-content/uploads/file/sbj/8912/8912_tokushu_3.pdf",
+      "publishedAt": "2011",
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "サツマイモに由来するモノテルペンアルコールのうち、リナロールは40ppbという低い濃度で感じられ、花や柑橘にたとえられる",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        },
+        {
+          "text": "サツマイモの品種によって、芋焼酎の香りのタイプは異なる",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        }
+      ]
+    },
+    {
+      "id": "takamine-2026",
+      "title": "焼酎の香味に寄与する成分の探索",
+      "publisher": "鹿児島大学農学部",
+      "url": "https://www.agri.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/03/03_03_takamine.pdf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-30",
+      "type": "academic",
+      "claims": [
+        {
+          "text": "製麴開始後約17時間の盛り麴を用いると、通常の出麴よりもフルーツ様の香りが強い芋焼酎ができた",
+          "section": "果物を入れずに、なぜ果物が香るのか"
+        }
+      ]
+    },
+    {
+      "id": "nissyoku-2026",
+      "title": "本格焼酎特集：国内でもカクテルメニューに バー市場開拓の動き",
+      "publisher": "日本食糧新聞",
+      "url": "https://news.nissyoku.co.jp/news/oya20260415110558706",
+      "publishedAt": "2026-05-11",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "香り系焼酎はトレンドとして定着し、独立した売場も目立つようになった",
+          "section": "香り系は「第4次ブーム」なのか"
+        },
+        {
+          "text": "2025年の本格焼酎の課税移出数量は33万1,451kLで、前年より2.7%減った",
+          "section": "香り系は「第4次ブーム」なのか"
+        }
+      ]
+    },
+    {
+      "id": "machimogu-2026",
+      "title": "鹿児島県酒造組合に聞く、芋焼酎の選び方と飲み方",
+      "publisher": "まちもぐ",
+      "url": "https://machimogu.jp/features/kagoshima-shochu-kaori",
+      "publishedAt": "2026-10-20",
+      "accessedAt": "2026-12-30",
+      "type": "media",
+      "claims": [
+        {
+          "text": "鹿児島県酒造組合が監修した香り表は、本格焼酎の香りを12に整理している",
+          "section": "香り系の登場：「芋くさい」からライチへ"
+        },
+        {
+          "text": "鹿児島県の焼酎の出荷量を押し上げたのは県外と海外だった",
+          "section": "香り系は「第4次ブーム」なのか"
+        }
+      ]
+    }
+  ]
+}

@@ -121,11 +121,44 @@ const crowd = () => {
   )
 }
 
+/** 焼酎：グラスから立ちのぼる3本の波が、果実を思わせる色の粒に変わる */
+const aroma = () => {
+  const next = random(4)
+  const colors = ["#e0567a", "#f2a65a", "#f6d365", "#9dbf6b", "#f3b7c4"]
+  const wave = (offset) => (y) =>
+    width / 2 +
+    offset * (1 + (900 - y) / 420) +
+    Math.sin(y / 95 + offset / 40) * (24 + (900 - y) / 9)
+  const waves = [-90, 0, 90].map((offset, i) => {
+    const x = wave(offset)
+    const points = Array.from({ length: 52 }, (_, step) => {
+      const y = 800 - step * 8
+      return `${x(y).toFixed(1)},${y}`
+    })
+    const grains = Array.from({ length: 70 }, () => {
+      const rise = next()
+      const y = 440 - rise * 460
+      const spread = 40 + rise * 420
+      const cx = x(y) + (next() - 0.5) * spread
+      return `<circle cx="${cx.toFixed(1)}" cy="${y.toFixed(1)}" r="${(8 + next() * 26).toFixed(1)}" fill="${colors[Math.floor(next() * colors.length)]}" fill-opacity="0.88"/>`
+    })
+    return `<polyline points="${points.join(" ")}" fill="none" stroke="${["#d98a4a", "#f7ead9", "#d98a4a"][i]}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>${grains.join("")}`
+  })
+  return sharp(
+    Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
+      <rect width="100%" height="100%" fill="#5c2a08"/>${waves.join("")}
+      <path d="M730 800 L775 1010 H1145 L1190 800 Z" fill="#f7ead9"/>
+      <path d="M744 866 L775 1010 H1145 L1176 866 Z" fill="#e9b872"/>
+    </svg>`)
+  )
+}
+
 const artworks = {
   www: marbling,
   "blue-sky": sky,
   "qr-code": code,
   "looking-up": crowd,
+  shochu: aroma,
 }
 
 await Promise.all(

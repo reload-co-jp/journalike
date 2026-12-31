@@ -102,7 +102,7 @@ export const ImageFigure = ({
   ...image
 }: ImageFigureProps) => (
   <figure className={styles.wide}>
-    <Image alt={alt} sizes="(min-width: 64rem) 55rem, 100vw" {...image} />
+    <Image alt={alt} sizes="(min-width: 80rem) 74rem, 100vw" {...image} />
     {(caption || credit) && (
       <figcaption className={styles.caption}>
         {caption}

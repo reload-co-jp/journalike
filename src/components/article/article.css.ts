@@ -103,20 +103,20 @@ export const notice = style({
 
 /* ---- 本文 ---- */
 
-/** 図表は、広い画面でだけ本文より左右に outset 分はみ出す */
-const columns = (outset: string) => `
-  [full-start] minmax(${vars.space.gutter}, 1fr)
-  [wide-start] ${outset}
-  [text-start] minmax(0, 41rem) [text-end]
-  ${outset} [wide-end]
-  minmax(${vars.space.gutter}, 1fr) [full-end]
-`
+const textWidth = "50rem"
+/** 図表が本文より左右にはみ出す幅。最大で図表幅がヘッダーと同じ 74rem に揃う */
+const outset = `clamp(0rem, calc((100vw - ${textWidth}) / 2 - ${vars.space.gutter}), 12rem)`
 
 /** 本文幅・図表幅・全幅の3段階を持つグリッド */
 export const grid = style({
   display: "grid",
-  gridTemplateColumns: columns("0"),
-  "@media": { [media.lg]: { gridTemplateColumns: columns("7rem") } },
+  gridTemplateColumns: `
+  [full-start] minmax(${vars.space.gutter}, 1fr)
+  [wide-start] ${outset}
+  [text-start] minmax(0, ${textWidth}) [text-end]
+  ${outset} [wide-end]
+  minmax(${vars.space.gutter}, 1fr) [full-end]
+`,
 })
 globalStyle(`:where(${grid}) > *`, { gridColumn: "text", minWidth: 0 })
 
